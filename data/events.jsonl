@@ -1,0 +1,9 @@
+{"event_id":"e4","record_id":"r1","revision":2,"op":"upsert","district":"east","minutes":40}
+{"event_id":"e2","record_id":"r2","revision":1,"op":"upsert","district":"west","minutes":5}
+{"event_id":"e3","record_id":"r3","revision":1,"op":"upsert","district":"east","minutes":17}
+{"event_id":"e5","record_id":"r2","revision":2,"op":"delete"}
+{"event_id":"e1","record_id":"r1","revision":1,"op":"upsert","district":"north","minutes":20}
+{"event_id":"e4","record_id":"r1","revision":2,"op":"upsert","district":"east","minutes":40}
+{"event_id":"e6","record_id":"r3","revision":1,"op":"upsert","district":"east","minutes":17}
+{"event_id":"e7","record_id":"r4","revision":1,"op":"delete"}
+{"event_id":"e8","record_id":"r5","revision":1,"op":"upsert","district":"south","minutes":0}

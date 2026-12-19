@@ -1,0 +1,38 @@
+name: Release equivalence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      SPARK_LOCAL_IP: 127.0.0.1
+      NXF_VER: 26.10.2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: |
+          python -m unittest discover -s tests -v
+          python stress.py --records 10000 --seed 42
+      - run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          curl -fsSL "https://github.com/nextflow-io/nextflow/releases/download/v${NXF_VER}/nextflow" -o "$RUNNER_TEMP/bin/nextflow"
+          chmod +x "$RUNNER_TEMP/bin/nextflow"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+          python -m pip install pyspark==4.0.1
+      - run: |
+          nextflow run . --events data/events.jsonl --backend python --outdir build/nxf-python -ansi-log false
+          nextflow run . --events data/events.jsonl --backend spark --outdir build/nxf-spark -ansi-log false
+          cmp build/nxf-python/release.json build/nxf-spark/release.json
+          test -s build/nxf-python/verification.txt && test -s build/nxf-spark/verification.txt
+      - run: |
+          printf '{not valid JSON}\n' > "${RUNNER_TEMP}/bad.jsonl"
+          if nextflow run . --events "${RUNNER_TEMP}/bad.jsonl" --outdir build/rejected -ansi-log false; then exit 1; fi
+          test ! -e build/rejected/release.json && test ! -e build/rejected/verification.txt
