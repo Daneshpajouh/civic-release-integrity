@@ -31,3 +31,14 @@ Eight local tests passed, including 40 combinations of shuffled input and differ
 ## Related work and boundaries
 
 [dbt incremental models](https://docs.getdbt.com/best-practices/materializations/4-incremental-models), [Hudi record merging](https://hudi.apache.org/docs/record_merger/) and [Delta Lake merge](https://docs.delta.io/delta-update/) already address related replay, ordering and update problems. This project demonstrates an explicit, checkable release gate, not a novel algorithm or a replacement for those systems. No clinical analysis, distributed performance claim, access-control system or production deployment. Built with AI assistance; not a claim of professional Spark experience.
+
+### Adversarial checks
+
+A Google Co-Scientist Workbench review of this synthetic design identified three
+failure modes that output parity alone cannot establish. The test suite now
+checks a tombstone across a database reopen and whole-batch rollback on an
+equal-revision conflict, strict schema rejection before any coercion, and
+preservation of an existing single-file release on injected replacement failure.
+The checks use independently stated expected outcomes. The publication test is
+an exception-injection test, not evidence of power-loss durability or atomic
+coordination between database state and multiple output files.
