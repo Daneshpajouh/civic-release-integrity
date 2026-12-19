@@ -31,7 +31,15 @@ jobs:
           nextflow run . --events data/events.jsonl --backend python --outdir build/nxf-python -ansi-log false
           nextflow run . --events data/events.jsonl --backend spark --outdir build/nxf-spark -ansi-log false
           cmp build/nxf-python/release.json build/nxf-spark/release.json
+          python state.py --database :memory: --batch data/events.jsonl --out build/sqlite-fixture.json
+          python audit_release.py build/nxf-python/release.json build/nxf-spark/release.json build/sqlite-fixture.json > build/known-answer-audit.json
+          cat build/known-answer-audit.json
           test -s build/nxf-python/verification.txt && test -s build/nxf-spark/verification.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: known-answer-audit
+          path: build/known-answer-audit.json
+          if-no-files-found: error
       - run: |
           printf '{not valid JSON}\n' > "${RUNNER_TEMP}/bad.jsonl"
           if nextflow run . --events "${RUNNER_TEMP}/bad.jsonl" --outdir build/rejected -ansi-log false; then exit 1; fi

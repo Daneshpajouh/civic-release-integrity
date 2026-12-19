@@ -42,3 +42,16 @@ preservation of an existing single-file release on injected replacement failure.
 The checks use independently stated expected outcomes. The publication test is
 an exception-injection test, not evidence of power-loss durability or atomic
 coordination between database state and multiple output files.
+
+### Known-answer audit: do the engines agree, or are they right?
+
+The CI run now checks Python, SQLite, and Spark against a hand-calculated
+answer for the same fixture. It then shows how nine deliberately shared bad
+outputs (including a consistent tombstone resurrection, a duplicate field,
+and subtle JSON type changes) pass a parity-only check but fail the
+independent audit. CI publishes a JSON report with each diagnostic. This is
+a targeted fixture and simulated common-mode faults, not a guarantee for
+arbitrary data or a measured error rate in production.
+
+Locally: `python3 audit_release.py build/nxf-python/release.json` after
+running the Nextflow workflow on `data/events.jsonl`.
