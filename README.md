@@ -55,3 +55,5 @@ arbitrary data or a measured error rate in production.
 
 Locally: `python3 audit_release.py build/nxf-python/release.json` after
 running the Nextflow workflow on `data/events.jsonl`.
+
+See the [public NYC aggregate case study](case-study/) for a reproducible example where every pairwise total can agree while underlying counts differ.

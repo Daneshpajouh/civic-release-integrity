@@ -1,0 +1,2040 @@
+[{"day":"2026-01-01T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"11"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"19"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"65"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"41"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"92"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"27"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"7"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"37"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"26"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"48"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"24"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"25"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"25"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"27"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"29"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"25"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"26"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"91"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"41"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"100"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"22"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"10"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"16"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"35"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"91"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"40"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"70"}
+,{"day":"2026-01-01T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"36"}
+,{"day":"2026-01-01T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-01T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"69"}
+,{"day":"2026-01-01T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-01T00:00:00.000","agency":"EDC","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-01T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"962"}
+,{"day":"2026-01-01T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"740"}
+,{"day":"2026-01-01T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"828"}
+,{"day":"2026-01-01T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"351"}
+,{"day":"2026-01-01T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"35"}
+,{"day":"2026-01-01T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"839"}
+,{"day":"2026-01-01T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1264"}
+,{"day":"2026-01-01T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"630"}
+,{"day":"2026-01-01T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1219"}
+,{"day":"2026-01-01T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"112"}
+,{"day":"2026-01-01T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-01T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-01T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-01T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-01T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"7"}
+,{"day":"2026-01-01T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"32"}
+,{"day":"2026-01-01T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"18"}
+,{"day":"2026-01-01T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"15"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"11"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"51"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"143"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"77"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"144"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"34"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"59"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"55"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"89"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"48"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"55"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"29"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"71"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"56"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"32"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"52"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"152"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"88"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"200"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"38"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"47"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"34"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"89"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"194"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"109"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"147"}
+,{"day":"2026-01-02T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"37"}
+,{"day":"2026-01-02T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-02T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"83"}
+,{"day":"2026-01-02T00:00:00.000","agency":"EDC","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-02T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1546"}
+,{"day":"2026-01-02T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1259"}
+,{"day":"2026-01-02T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1077"}
+,{"day":"2026-01-02T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"522"}
+,{"day":"2026-01-02T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"47"}
+,{"day":"2026-01-02T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"611"}
+,{"day":"2026-01-02T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1124"}
+,{"day":"2026-01-02T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"558"}
+,{"day":"2026-01-02T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1086"}
+,{"day":"2026-01-02T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"92"}
+,{"day":"2026-01-02T00:00:00.000","agency":"NYPD","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-02T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-02T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-02T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-02T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-02T00:00:00.000","agency":"OTI","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-02T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-02T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-02T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"45"}
+,{"day":"2026-01-02T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"29"}
+,{"day":"2026-01-02T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-02T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"19"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"13"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"13"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"35"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"113"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"68"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"127"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"33"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"40"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"11"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"39"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"54"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"42"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"63"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"18"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"33"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"60"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"50"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"23"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"44"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"93"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"62"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"94"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"40"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"7"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"12"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"17"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"48"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"146"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"81"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"127"}
+,{"day":"2026-01-03T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"44"}
+,{"day":"2026-01-03T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-03T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"79"}
+,{"day":"2026-01-03T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-03T00:00:00.000","agency":"EDC","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-03T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1057"}
+,{"day":"2026-01-03T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"988"}
+,{"day":"2026-01-03T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"885"}
+,{"day":"2026-01-03T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"409"}
+,{"day":"2026-01-03T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"37"}
+,{"day":"2026-01-03T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"619"}
+,{"day":"2026-01-03T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1155"}
+,{"day":"2026-01-03T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"614"}
+,{"day":"2026-01-03T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1085"}
+,{"day":"2026-01-03T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"90"}
+,{"day":"2026-01-03T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-03T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-03T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-03T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-03T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-03T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-03T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"22"}
+,{"day":"2026-01-03T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"31"}
+,{"day":"2026-01-03T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-03T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"6"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"43"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"128"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"85"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"126"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"42"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DEP","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"41"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"8"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"34"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"75"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"45"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"50"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"24"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"49"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"46"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"17"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"38"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"81"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"56"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"84"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"18"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"15"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"53"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"156"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"74"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"125"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"21"}
+,{"day":"2026-01-04T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-04T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-04T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"58"}
+,{"day":"2026-01-04T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-04T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1113"}
+,{"day":"2026-01-04T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"802"}
+,{"day":"2026-01-04T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"807"}
+,{"day":"2026-01-04T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"328"}
+,{"day":"2026-01-04T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"27"}
+,{"day":"2026-01-04T00:00:00.000","agency":"HPD","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-04T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"677"}
+,{"day":"2026-01-04T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1297"}
+,{"day":"2026-01-04T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"548"}
+,{"day":"2026-01-04T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1102"}
+,{"day":"2026-01-04T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"100"}
+,{"day":"2026-01-04T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-04T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-04T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-04T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-04T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-04T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-04T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"50"}
+,{"day":"2026-01-04T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"23"}
+,{"day":"2026-01-04T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"12"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"20"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"24"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"57"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"160"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"124"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"171"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"25"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"55"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"7"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"69"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"105"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"71"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"83"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"13"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"4"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"31"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"69"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"66"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"58"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"80"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"213"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"117"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"251"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"53"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"18"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"53"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"12"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"46"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"107"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"270"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"141"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"178"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"53"}
+,{"day":"2026-01-05T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-05T00:00:00.000","agency":"EDC","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-05T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"22"}
+,{"day":"2026-01-05T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"34"}
+,{"day":"2026-01-05T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1479"}
+,{"day":"2026-01-05T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1177"}
+,{"day":"2026-01-05T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1100"}
+,{"day":"2026-01-05T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"560"}
+,{"day":"2026-01-05T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"53"}
+,{"day":"2026-01-05T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"600"}
+,{"day":"2026-01-05T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1354"}
+,{"day":"2026-01-05T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"621"}
+,{"day":"2026-01-05T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1286"}
+,{"day":"2026-01-05T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"161"}
+,{"day":"2026-01-05T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-05T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-05T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"4"}
+,{"day":"2026-01-05T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-05T00:00:00.000","agency":"OTI","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-05T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-05T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-05T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"31"}
+,{"day":"2026-01-05T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"32"}
+,{"day":"2026-01-05T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-05T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"12"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"21"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"9"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"17"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"50"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"180"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"130"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"151"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"52"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"11"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"77"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"19"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"70"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"126"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"61"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"81"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"13"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"5"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"37"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"77"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"81"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"39"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"95"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"209"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"111"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"221"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"49"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"19"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"45"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"17"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"50"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DPR","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"125"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"279"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"145"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"235"}
+,{"day":"2026-01-06T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"75"}
+,{"day":"2026-01-06T00:00:00.000","agency":"EDC","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-06T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"29"}
+,{"day":"2026-01-06T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-06T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-06T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1276"}
+,{"day":"2026-01-06T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"839"}
+,{"day":"2026-01-06T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"761"}
+,{"day":"2026-01-06T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"391"}
+,{"day":"2026-01-06T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"84"}
+,{"day":"2026-01-06T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"583"}
+,{"day":"2026-01-06T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1417"}
+,{"day":"2026-01-06T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"595"}
+,{"day":"2026-01-06T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1181"}
+,{"day":"2026-01-06T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"98"}
+,{"day":"2026-01-06T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-06T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-06T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-06T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-06T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-06T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"29"}
+,{"day":"2026-01-06T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"30"}
+,{"day":"2026-01-06T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"11"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"24"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"9"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"52"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"172"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"196"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"143"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"49"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"19"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"76"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"6"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"69"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"135"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"71"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"80"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"18"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOB","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"37"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"47"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"70"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"44"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"79"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"209"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"118"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"276"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"65"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"12"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"46"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"15"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"46"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"13"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"145"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"322"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"165"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"214"}
+,{"day":"2026-01-07T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"63"}
+,{"day":"2026-01-07T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-07T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"27"}
+,{"day":"2026-01-07T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-07T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1062"}
+,{"day":"2026-01-07T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"758"}
+,{"day":"2026-01-07T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"717"}
+,{"day":"2026-01-07T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"403"}
+,{"day":"2026-01-07T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"55"}
+,{"day":"2026-01-07T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"669"}
+,{"day":"2026-01-07T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1437"}
+,{"day":"2026-01-07T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"687"}
+,{"day":"2026-01-07T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1267"}
+,{"day":"2026-01-07T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"106"}
+,{"day":"2026-01-07T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-07T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"3"}
+,{"day":"2026-01-07T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"5"}
+,{"day":"2026-01-07T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-07T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-07T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"21"}
+,{"day":"2026-01-07T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"38"}
+,{"day":"2026-01-07T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"27"}
+,{"day":"2026-01-07T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"17"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"13"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"13"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"57"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"181"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"141"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"153"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"38"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"21"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"99"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"6"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"58"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"110"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"71"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"103"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"16"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"37"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"70"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"56"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"43"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"117"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"234"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"109"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"202"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"43"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"8"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"15"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"47"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"26"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"67"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"12"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"145"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"311"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"170"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"231"}
+,{"day":"2026-01-08T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"86"}
+,{"day":"2026-01-08T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"37"}
+,{"day":"2026-01-08T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"44"}
+,{"day":"2026-01-08T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1112"}
+,{"day":"2026-01-08T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"782"}
+,{"day":"2026-01-08T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"642"}
+,{"day":"2026-01-08T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"327"}
+,{"day":"2026-01-08T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"40"}
+,{"day":"2026-01-08T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"713"}
+,{"day":"2026-01-08T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1469"}
+,{"day":"2026-01-08T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"748"}
+,{"day":"2026-01-08T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1266"}
+,{"day":"2026-01-08T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"107"}
+,{"day":"2026-01-08T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-08T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-08T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"3"}
+,{"day":"2026-01-08T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-08T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-08T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-08T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"11"}
+,{"day":"2026-01-08T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"39"}
+,{"day":"2026-01-08T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"21"}
+,{"day":"2026-01-08T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-08T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"23"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"13"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"16"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"29"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"181"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"110"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"127"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"33"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"21"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"109"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"10"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"59"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"114"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"63"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"63"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"13"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"38"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"83"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"70"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"38"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"51"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"156"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"119"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"215"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"42"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"4"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"13"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"52"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"17"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"57"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"16"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"111"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"348"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"172"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"276"}
+,{"day":"2026-01-09T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"84"}
+,{"day":"2026-01-09T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-09T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"10"}
+,{"day":"2026-01-09T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"838"}
+,{"day":"2026-01-09T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"767"}
+,{"day":"2026-01-09T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"604"}
+,{"day":"2026-01-09T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"283"}
+,{"day":"2026-01-09T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"41"}
+,{"day":"2026-01-09T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"613"}
+,{"day":"2026-01-09T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1421"}
+,{"day":"2026-01-09T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"857"}
+,{"day":"2026-01-09T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1199"}
+,{"day":"2026-01-09T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"163"}
+,{"day":"2026-01-09T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-09T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-09T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-09T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-09T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-09T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-09T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"40"}
+,{"day":"2026-01-09T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"18"}
+,{"day":"2026-01-09T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-09T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"4"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"32"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"86"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"82"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"84"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"76"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"10"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"38"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"70"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"31"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"59"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"26"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"42"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"44"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"25"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"34"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"133"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"66"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"146"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"44"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"29"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"22"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"32"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"5"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"81"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"193"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"101"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"161"}
+,{"day":"2026-01-10T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"48"}
+,{"day":"2026-01-10T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-10T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"687"}
+,{"day":"2026-01-10T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"655"}
+,{"day":"2026-01-10T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"434"}
+,{"day":"2026-01-10T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"221"}
+,{"day":"2026-01-10T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"43"}
+,{"day":"2026-01-10T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"769"}
+,{"day":"2026-01-10T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1296"}
+,{"day":"2026-01-10T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"732"}
+,{"day":"2026-01-10T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1186"}
+,{"day":"2026-01-10T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"107"}
+,{"day":"2026-01-10T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-10T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"3"}
+,{"day":"2026-01-10T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-10T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-10T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-10T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-10T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"25"}
+,{"day":"2026-01-10T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"89"}
+,{"day":"2026-01-10T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"28"}
+,{"day":"2026-01-10T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"15"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"8"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"43"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"114"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"79"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"118"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"19"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"59"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"9"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"31"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"55"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"39"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"88"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"9"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"33"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"42"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"45"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"27"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"5"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"51"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"161"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"48"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"142"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"53"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"14"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"43"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"13"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"29"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"111"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"260"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"97"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"151"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"67"}
+,{"day":"2026-01-11T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-11T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-11T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"34"}
+,{"day":"2026-01-11T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-11T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"643"}
+,{"day":"2026-01-11T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"654"}
+,{"day":"2026-01-11T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"411"}
+,{"day":"2026-01-11T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"215"}
+,{"day":"2026-01-11T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"36"}
+,{"day":"2026-01-11T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"962"}
+,{"day":"2026-01-11T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1307"}
+,{"day":"2026-01-11T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"599"}
+,{"day":"2026-01-11T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1334"}
+,{"day":"2026-01-11T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"111"}
+,{"day":"2026-01-11T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-11T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-11T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-11T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-11T00:00:00.000","agency":"OTI","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-11T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-11T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"7"}
+,{"day":"2026-01-11T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"43"}
+,{"day":"2026-01-11T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-11T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"21"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"10"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"32"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"159"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"129"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"309"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"33"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"11"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"57"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"9"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"73"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"108"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"66"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"95"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"26"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"60"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"50"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"49"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"60"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"214"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"102"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"318"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"75"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"4"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"12"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"49"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"17"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"60"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"12"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"130"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"252"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"148"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"232"}
+,{"day":"2026-01-12T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"60"}
+,{"day":"2026-01-12T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-12T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"15"}
+,{"day":"2026-01-12T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-12T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1306"}
+,{"day":"2026-01-12T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1044"}
+,{"day":"2026-01-12T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"856"}
+,{"day":"2026-01-12T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"546"}
+,{"day":"2026-01-12T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"21"}
+,{"day":"2026-01-12T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"694"}
+,{"day":"2026-01-12T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1315"}
+,{"day":"2026-01-12T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"687"}
+,{"day":"2026-01-12T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1155"}
+,{"day":"2026-01-12T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"125"}
+,{"day":"2026-01-12T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-12T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-12T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-12T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-12T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-12T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-12T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"50"}
+,{"day":"2026-01-12T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"27"}
+,{"day":"2026-01-12T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"21"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"13"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"18"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"43"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"171"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"117"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"284"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"42"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"80"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"57"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"89"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"64"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"89"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"37"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"67"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"49"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"54"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"90"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"212"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"104"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"274"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"77"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"16"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"52"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"18"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"43"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"9"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"132"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"300"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"150"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"228"}
+,{"day":"2026-01-13T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"69"}
+,{"day":"2026-01-13T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-13T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"10"}
+,{"day":"2026-01-13T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"19"}
+,{"day":"2026-01-13T00:00:00.000","agency":"EDC","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-13T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1024"}
+,{"day":"2026-01-13T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"800"}
+,{"day":"2026-01-13T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"661"}
+,{"day":"2026-01-13T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"380"}
+,{"day":"2026-01-13T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"58"}
+,{"day":"2026-01-13T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"653"}
+,{"day":"2026-01-13T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1320"}
+,{"day":"2026-01-13T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"655"}
+,{"day":"2026-01-13T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1102"}
+,{"day":"2026-01-13T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"140"}
+,{"day":"2026-01-13T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-13T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-13T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-13T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-13T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"22"}
+,{"day":"2026-01-13T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"82"}
+,{"day":"2026-01-13T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"21"}
+,{"day":"2026-01-13T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-13T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"9"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"17"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"9"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"44"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"112"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"110"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"214"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"16"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"11"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"23"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"97"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"86"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"95"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"57"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"77"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"30"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"67"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"63"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"45"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"16"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"127"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"197"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"161"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"304"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"64"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"14"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"61"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"54"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"106"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"295"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"147"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"251"}
+,{"day":"2026-01-14T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"77"}
+,{"day":"2026-01-14T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-14T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"23"}
+,{"day":"2026-01-14T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-14T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"867"}
+,{"day":"2026-01-14T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"725"}
+,{"day":"2026-01-14T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"624"}
+,{"day":"2026-01-14T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"322"}
+,{"day":"2026-01-14T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"36"}
+,{"day":"2026-01-14T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"591"}
+,{"day":"2026-01-14T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1431"}
+,{"day":"2026-01-14T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"721"}
+,{"day":"2026-01-14T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1078"}
+,{"day":"2026-01-14T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"118"}
+,{"day":"2026-01-14T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-14T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-14T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-14T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-14T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"34"}
+,{"day":"2026-01-14T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-14T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"9"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"12"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"16"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"60"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"133"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"147"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"156"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"29"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"83"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"50"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"91"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"64"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"85"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"32"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"57"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"47"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"35"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"70"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"188"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"87"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"228"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"69"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"61"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"25"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"44"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"151"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"250"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"147"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"225"}
+,{"day":"2026-01-15T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"57"}
+,{"day":"2026-01-15T00:00:00.000","agency":"EDC","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-15T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"15"}
+,{"day":"2026-01-15T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1106"}
+,{"day":"2026-01-15T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"865"}
+,{"day":"2026-01-15T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"734"}
+,{"day":"2026-01-15T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"476"}
+,{"day":"2026-01-15T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"30"}
+,{"day":"2026-01-15T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"642"}
+,{"day":"2026-01-15T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1389"}
+,{"day":"2026-01-15T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"560"}
+,{"day":"2026-01-15T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1150"}
+,{"day":"2026-01-15T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"116"}
+,{"day":"2026-01-15T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-15T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-15T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"OTI","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-15T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-15T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"53"}
+,{"day":"2026-01-15T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"27"}
+,{"day":"2026-01-15T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-15T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"40"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"139"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"96"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"164"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"37"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"66"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"43"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"131"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"53"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"79"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"26"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"57"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"57"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"32"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"50"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"211"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"135"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"201"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"57"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"40"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"12"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"53"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"102"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"245"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"164"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"212"}
+,{"day":"2026-01-16T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"83"}
+,{"day":"2026-01-16T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"26"}
+,{"day":"2026-01-16T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"6"}
+,{"day":"2026-01-16T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-16T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1335"}
+,{"day":"2026-01-16T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1046"}
+,{"day":"2026-01-16T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"879"}
+,{"day":"2026-01-16T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"480"}
+,{"day":"2026-01-16T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"47"}
+,{"day":"2026-01-16T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"650"}
+,{"day":"2026-01-16T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1409"}
+,{"day":"2026-01-16T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"630"}
+,{"day":"2026-01-16T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1129"}
+,{"day":"2026-01-16T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"78"}
+,{"day":"2026-01-16T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-16T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-16T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-16T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-16T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-16T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"17"}
+,{"day":"2026-01-16T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"55"}
+,{"day":"2026-01-16T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"33"}
+,{"day":"2026-01-16T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"6"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"9"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"7"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"26"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"82"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"80"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"79"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"42"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"29"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"46"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"47"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"52"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"27"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"39"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"33"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"21"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"24"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"84"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"56"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"102"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"9"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"28"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"12"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"22"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"67"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"151"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"68"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"142"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"69"}
+,{"day":"2026-01-17T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-17T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"3"}
+,{"day":"2026-01-17T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"785"}
+,{"day":"2026-01-17T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"635"}
+,{"day":"2026-01-17T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"542"}
+,{"day":"2026-01-17T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"344"}
+,{"day":"2026-01-17T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"22"}
+,{"day":"2026-01-17T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"697"}
+,{"day":"2026-01-17T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1296"}
+,{"day":"2026-01-17T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"688"}
+,{"day":"2026-01-17T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1231"}
+,{"day":"2026-01-17T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"93"}
+,{"day":"2026-01-17T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-17T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-17T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-17T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-17T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-17T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"33"}
+,{"day":"2026-01-17T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"18"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"6"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"29"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"74"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"60"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"60"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"13"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"47"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"21"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"52"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"21"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"41"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"5"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"20"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"53"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"47"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"19"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"45"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"109"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"54"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"141"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"29"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"44"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"92"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"49"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"105"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"38"}
+,{"day":"2026-01-18T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-18T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-18T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"819"}
+,{"day":"2026-01-18T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"563"}
+,{"day":"2026-01-18T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"509"}
+,{"day":"2026-01-18T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"316"}
+,{"day":"2026-01-18T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"20"}
+,{"day":"2026-01-18T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"753"}
+,{"day":"2026-01-18T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1114"}
+,{"day":"2026-01-18T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"627"}
+,{"day":"2026-01-18T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1086"}
+,{"day":"2026-01-18T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"75"}
+,{"day":"2026-01-18T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-18T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"5"}
+,{"day":"2026-01-18T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-18T00:00:00.000","agency":"OTI","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-18T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-18T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-18T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"53"}
+,{"day":"2026-01-18T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-18T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"5"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"7"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"51"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"97"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"87"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"75"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"16"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"50"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"37"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"68"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"40"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"47"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"23"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"47"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"51"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"32"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"51"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"119"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"54"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"176"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"38"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"4"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"35"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"21"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"39"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"119"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"518"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"187"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"408"}
+,{"day":"2026-01-19T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"91"}
+,{"day":"2026-01-19T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"21"}
+,{"day":"2026-01-19T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"63"}
+,{"day":"2026-01-19T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1213"}
+,{"day":"2026-01-19T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1010"}
+,{"day":"2026-01-19T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"691"}
+,{"day":"2026-01-19T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"456"}
+,{"day":"2026-01-19T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"74"}
+,{"day":"2026-01-19T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"656"}
+,{"day":"2026-01-19T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1092"}
+,{"day":"2026-01-19T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"531"}
+,{"day":"2026-01-19T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1063"}
+,{"day":"2026-01-19T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"94"}
+,{"day":"2026-01-19T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-19T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-19T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"4"}
+,{"day":"2026-01-19T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-19T00:00:00.000","agency":"OTI","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-19T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-19T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"7"}
+,{"day":"2026-01-19T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"25"}
+,{"day":"2026-01-19T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-19T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"11"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"20"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"44"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"106"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"102"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"124"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"20"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"24"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"72"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"10"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"65"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"92"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"64"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"74"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"41"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"66"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"63"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"35"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"47"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"188"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"74"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"207"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"61"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"19"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"36"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"19"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"37"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"12"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"165"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"563"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"119"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"509"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"140"}
+,{"day":"2026-01-20T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-20T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"17"}
+,{"day":"2026-01-20T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"37"}
+,{"day":"2026-01-20T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1905"}
+,{"day":"2026-01-20T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1584"}
+,{"day":"2026-01-20T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1302"}
+,{"day":"2026-01-20T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"756"}
+,{"day":"2026-01-20T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"68"}
+,{"day":"2026-01-20T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"580"}
+,{"day":"2026-01-20T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1204"}
+,{"day":"2026-01-20T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"504"}
+,{"day":"2026-01-20T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"982"}
+,{"day":"2026-01-20T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"74"}
+,{"day":"2026-01-20T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-20T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-20T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"3"}
+,{"day":"2026-01-20T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-20T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-20T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-20T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-20T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"114"}
+,{"day":"2026-01-20T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"36"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"17"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"58"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"171"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"122"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"168"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"38"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"70"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"65"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"95"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"58"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"62"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"37"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"72"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"52"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"25"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"69"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"191"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"110"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"266"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"79"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"15"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"50"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"13"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"35"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"118"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"386"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"143"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"388"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"93"}
+,{"day":"2026-01-21T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-21T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-21T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"17"}
+,{"day":"2026-01-21T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-21T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1937"}
+,{"day":"2026-01-21T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1483"}
+,{"day":"2026-01-21T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1232"}
+,{"day":"2026-01-21T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"638"}
+,{"day":"2026-01-21T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"82"}
+,{"day":"2026-01-21T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"606"}
+,{"day":"2026-01-21T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1168"}
+,{"day":"2026-01-21T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"528"}
+,{"day":"2026-01-21T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1067"}
+,{"day":"2026-01-21T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"108"}
+,{"day":"2026-01-21T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-21T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-21T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"10"}
+,{"day":"2026-01-21T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-21T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-21T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-21T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"48"}
+,{"day":"2026-01-21T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"26"}
+,{"day":"2026-01-21T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"20"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"17"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"69"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"169"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"114"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"149"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"34"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"74"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"13"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"54"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"112"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"64"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"81"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"3"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"28"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"65"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"77"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"29"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"90"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"175"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"124"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"218"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"64"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"46"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"11"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"36"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"94"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"239"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"152"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"200"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"55"}
+,{"day":"2026-01-22T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"35"}
+,{"day":"2026-01-22T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"24"}
+,{"day":"2026-01-22T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1209"}
+,{"day":"2026-01-22T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"949"}
+,{"day":"2026-01-22T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"859"}
+,{"day":"2026-01-22T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"515"}
+,{"day":"2026-01-22T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"44"}
+,{"day":"2026-01-22T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"985"}
+,{"day":"2026-01-22T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1451"}
+,{"day":"2026-01-22T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"623"}
+,{"day":"2026-01-22T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1133"}
+,{"day":"2026-01-22T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"105"}
+,{"day":"2026-01-22T00:00:00.000","agency":"NYPD","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-22T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-22T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-22T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-22T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-22T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"52"}
+,{"day":"2026-01-22T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"24"}
+,{"day":"2026-01-22T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-22T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"9"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"61"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"123"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"102"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"144"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"29"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"43"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"74"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"72"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"82"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"49"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"71"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"12"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"27"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"60"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"54"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"29"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"73"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"192"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"112"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"192"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"48"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"15"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"37"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"11"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"43"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"14"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DPR","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"120"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"247"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"122"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"201"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"48"}
+,{"day":"2026-01-23T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"17"}
+,{"day":"2026-01-23T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"17"}
+,{"day":"2026-01-23T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-23T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1319"}
+,{"day":"2026-01-23T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1004"}
+,{"day":"2026-01-23T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"964"}
+,{"day":"2026-01-23T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"613"}
+,{"day":"2026-01-23T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"49"}
+,{"day":"2026-01-23T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"698"}
+,{"day":"2026-01-23T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1388"}
+,{"day":"2026-01-23T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"666"}
+,{"day":"2026-01-23T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1185"}
+,{"day":"2026-01-23T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"113"}
+,{"day":"2026-01-23T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-23T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-23T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"6"}
+,{"day":"2026-01-23T00:00:00.000","agency":"OTI","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-23T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"20"}
+,{"day":"2026-01-23T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"60"}
+,{"day":"2026-01-23T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-23T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"5"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"9"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"6"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"8"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"52"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"194"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"86"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"179"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"42"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"56"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"107"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"35"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"39"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"54"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"48"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"61"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"36"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"46"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"66"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"25"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"21"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"95"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"46"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"146"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"5"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"11"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"22"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"65"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"140"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"55"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"116"}
+,{"day":"2026-01-24T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"43"}
+,{"day":"2026-01-24T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-24T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"44"}
+,{"day":"2026-01-24T00:00:00.000","agency":"EDC","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-24T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"2286"}
+,{"day":"2026-01-24T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"2290"}
+,{"day":"2026-01-24T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1444"}
+,{"day":"2026-01-24T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"1012"}
+,{"day":"2026-01-24T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"66"}
+,{"day":"2026-01-24T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"714"}
+,{"day":"2026-01-24T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1252"}
+,{"day":"2026-01-24T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"615"}
+,{"day":"2026-01-24T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1126"}
+,{"day":"2026-01-24T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"103"}
+,{"day":"2026-01-24T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-24T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"3"}
+,{"day":"2026-01-24T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-24T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-24T00:00:00.000","agency":"OTI","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-24T00:00:00.000","agency":"OTI","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-24T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-24T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-24T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"31"}
+,{"day":"2026-01-24T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"19"}
+,{"day":"2026-01-24T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"6"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"29"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"76"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"58"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"74"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"20"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"71"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"117"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"29"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"31"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"35"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"35"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"26"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"18"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"32"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"31"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"22"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"29"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"52"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"31"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"67"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"26"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"19"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"11"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"143"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"342"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"83"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"504"}
+,{"day":"2026-01-25T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"372"}
+,{"day":"2026-01-25T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-25T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"2358"}
+,{"day":"2026-01-25T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1899"}
+,{"day":"2026-01-25T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1567"}
+,{"day":"2026-01-25T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"957"}
+,{"day":"2026-01-25T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"63"}
+,{"day":"2026-01-25T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"601"}
+,{"day":"2026-01-25T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"812"}
+,{"day":"2026-01-25T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"431"}
+,{"day":"2026-01-25T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"731"}
+,{"day":"2026-01-25T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"81"}
+,{"day":"2026-01-25T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-25T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-25T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-25T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"19"}
+,{"day":"2026-01-25T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"14"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"11"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"13"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"40"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"97"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"45"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"187"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"374"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"60"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"6"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"31"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"81"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"43"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"53"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOE","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"27"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"59"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"57"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"16"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"69"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"160"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"67"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"105"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"24"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"4"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"15"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"48"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"36"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"23"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"504"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"1546"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"417"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"1541"}
+,{"day":"2026-01-26T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"1043"}
+,{"day":"2026-01-26T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"2"}
+,{"day":"2026-01-26T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1855"}
+,{"day":"2026-01-26T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1744"}
+,{"day":"2026-01-26T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1423"}
+,{"day":"2026-01-26T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"763"}
+,{"day":"2026-01-26T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"123"}
+,{"day":"2026-01-26T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"524"}
+,{"day":"2026-01-26T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"935"}
+,{"day":"2026-01-26T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"366"}
+,{"day":"2026-01-26T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"918"}
+,{"day":"2026-01-26T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"107"}
+,{"day":"2026-01-26T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"5"}
+,{"day":"2026-01-26T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-26T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-26T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-26T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"15"}
+,{"day":"2026-01-26T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"59"}
+,{"day":"2026-01-26T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"18"}
+,{"day":"2026-01-26T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"5"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"11"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"6"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"16"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"67"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"141"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"48"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"153"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"39"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"35"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"101"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"21"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"62"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"90"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"55"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"69"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"8"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"9"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"16"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOE","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"38"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"56"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"60"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"40"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"95"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"201"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"148"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"237"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"59"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"12"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"25"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"75"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"59"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"52"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"18"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DPR","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"721"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"2075"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"686"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"1968"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"875"}
+,{"day":"2026-01-27T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-27T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"22"}
+,{"day":"2026-01-27T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"10"}
+,{"day":"2026-01-27T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"5"}
+,{"day":"2026-01-27T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"2179"}
+,{"day":"2026-01-27T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1913"}
+,{"day":"2026-01-27T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1508"}
+,{"day":"2026-01-27T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"836"}
+,{"day":"2026-01-27T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"112"}
+,{"day":"2026-01-27T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"1093"}
+,{"day":"2026-01-27T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1294"}
+,{"day":"2026-01-27T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"408"}
+,{"day":"2026-01-27T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1140"}
+,{"day":"2026-01-27T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"134"}
+,{"day":"2026-01-27T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-27T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"3"}
+,{"day":"2026-01-27T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-27T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-27T00:00:00.000","agency":"OTI","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-27T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-27T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"6"}
+,{"day":"2026-01-27T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"23"}
+,{"day":"2026-01-27T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"19"}
+,{"day":"2026-01-27T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-27T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"10"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"11"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"55"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"124"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"78"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"139"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"46"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"9"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"36"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"170"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"28"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"48"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"102"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"55"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"67"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"7"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"24"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"4"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"12"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOE","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"30"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"63"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"57"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"40"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"83"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"177"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"181"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"222"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"43"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"3"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"11"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"65"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"26"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"56"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"497"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"1470"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"464"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"1392"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"577"}
+,{"day":"2026-01-28T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-28T00:00:00.000","agency":"EDC","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-28T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"16"}
+,{"day":"2026-01-28T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"9"}
+,{"day":"2026-01-28T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-28T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"2167"}
+,{"day":"2026-01-28T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1693"}
+,{"day":"2026-01-28T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1477"}
+,{"day":"2026-01-28T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"903"}
+,{"day":"2026-01-28T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"105"}
+,{"day":"2026-01-28T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"706"}
+,{"day":"2026-01-28T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1438"}
+,{"day":"2026-01-28T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"484"}
+,{"day":"2026-01-28T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1170"}
+,{"day":"2026-01-28T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"142"}
+,{"day":"2026-01-28T00:00:00.000","agency":"NYPD","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-28T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-28T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"7"}
+,{"day":"2026-01-28T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"6"}
+,{"day":"2026-01-28T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-28T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-28T00:00:00.000","agency":"OTI","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-28T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-28T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"15"}
+,{"day":"2026-01-28T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"46"}
+,{"day":"2026-01-28T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"38"}
+,{"day":"2026-01-28T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"23"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"9"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"48"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"153"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"102"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"135"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"47"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"33"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"153"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"15"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"42"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"73"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"76"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"60"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"11"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"10"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"3"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"10"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOE","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"41"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"54"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"95"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"41"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"4"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"70"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"184"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"121"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"206"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"18"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"5"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"18"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"46"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"28"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"36"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"10"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DPR","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"370"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"970"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"275"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"850"}
+,{"day":"2026-01-29T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"343"}
+,{"day":"2026-01-29T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"14"}
+,{"day":"2026-01-29T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"42"}
+,{"day":"2026-01-29T00:00:00.000","agency":"EDC","borough":"QUEENS","requests":"4"}
+,{"day":"2026-01-29T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"2025"}
+,{"day":"2026-01-29T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1906"}
+,{"day":"2026-01-29T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1494"}
+,{"day":"2026-01-29T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"875"}
+,{"day":"2026-01-29T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"107"}
+,{"day":"2026-01-29T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"663"}
+,{"day":"2026-01-29T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1416"}
+,{"day":"2026-01-29T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"479"}
+,{"day":"2026-01-29T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1223"}
+,{"day":"2026-01-29T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"168"}
+,{"day":"2026-01-29T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-29T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"8"}
+,{"day":"2026-01-29T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"11"}
+,{"day":"2026-01-29T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-29T00:00:00.000","agency":"OOS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-29T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"3"}
+,{"day":"2026-01-29T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-29T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"46"}
+,{"day":"2026-01-29T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"30"}
+,{"day":"2026-01-29T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"27"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"14"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"10"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DCWP","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"55"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"142"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"94"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"136"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"58"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DHS","borough":"BRONX","requests":"7"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DHS","borough":"BROOKLYN","requests":"32"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"127"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"24"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DHS","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"40"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"78"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"54"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"67"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"15"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOE","borough":"BRONX","requests":"4"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"10"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"4"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"7"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOE","borough":"STATEN ISLAND","requests":"5"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"42"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"48"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"83"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"35"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"5"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"44"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"77"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"49"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"110"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"22"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"13"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"43"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"20"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"31"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DPR","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"214"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"553"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"182"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"568"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"227"}
+,{"day":"2026-01-30T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-30T00:00:00.000","agency":"EDC","borough":"BROOKLYN","requests":"7"}
+,{"day":"2026-01-30T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"18"}
+,{"day":"2026-01-30T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"2521"}
+,{"day":"2026-01-30T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"2332"}
+,{"day":"2026-01-30T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1862"}
+,{"day":"2026-01-30T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"1036"}
+,{"day":"2026-01-30T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"101"}
+,{"day":"2026-01-30T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"766"}
+,{"day":"2026-01-30T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1358"}
+,{"day":"2026-01-30T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"549"}
+,{"day":"2026-01-30T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1216"}
+,{"day":"2026-01-30T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"136"}
+,{"day":"2026-01-30T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"1"}
+,{"day":"2026-01-30T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-30T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"8"}
+,{"day":"2026-01-30T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"3"}
+,{"day":"2026-01-30T00:00:00.000","agency":"OTI","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-30T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-30T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"18"}
+,{"day":"2026-01-30T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"61"}
+,{"day":"2026-01-30T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"38"}
+,{"day":"2026-01-30T00:00:00.000","agency":"TLC","borough":"STATEN ISLAND","requests":"2"}
+,{"day":"2026-01-30T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DCWP","borough":"BRONX","requests":"6"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DCWP","borough":"BROOKLYN","requests":"12"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DCWP","borough":"MANHATTAN","requests":"7"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DCWP","borough":"QUEENS","requests":"11"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DCWP","borough":"STATEN ISLAND","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DEP","borough":"BRONX","requests":"56"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DEP","borough":"BROOKLYN","requests":"159"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DEP","borough":"MANHATTAN","requests":"82"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DEP","borough":"QUEENS","requests":"175"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DEP","borough":"STATEN ISLAND","requests":"55"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DHS","borough":"MANHATTAN","requests":"2"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DHS","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOB","borough":"BRONX","requests":"46"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOB","borough":"BROOKLYN","requests":"57"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOB","borough":"MANHATTAN","requests":"49"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOB","borough":"QUEENS","requests":"44"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOB","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOE","borough":"BROOKLYN","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOE","borough":"MANHATTAN","requests":"3"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOE","borough":"QUEENS","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOHMH","borough":"BRONX","requests":"19"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOHMH","borough":"BROOKLYN","requests":"38"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOHMH","borough":"MANHATTAN","requests":"60"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOHMH","borough":"QUEENS","requests":"20"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOHMH","borough":"STATEN ISLAND","requests":"5"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOHMH","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOT","borough":"BRONX","requests":"20"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOT","borough":"BROOKLYN","requests":"38"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOT","borough":"MANHATTAN","requests":"32"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOT","borough":"QUEENS","requests":"54"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOT","borough":"STATEN ISLAND","requests":"6"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DOT","borough":"Unspecified","requests":"2"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DPR","borough":"BRONX","requests":"8"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DPR","borough":"BROOKLYN","requests":"20"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DPR","borough":"MANHATTAN","requests":"15"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DPR","borough":"QUEENS","requests":"11"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DPR","borough":"STATEN ISLAND","requests":"3"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DSNY","borough":"BRONX","requests":"150"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DSNY","borough":"BROOKLYN","requests":"389"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DSNY","borough":"MANHATTAN","requests":"137"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DSNY","borough":"QUEENS","requests":"400"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DSNY","borough":"STATEN ISLAND","requests":"133"}
+,{"day":"2026-01-31T00:00:00.000","agency":"DSNY","borough":"Unspecified","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"EDC","borough":"MANHATTAN","requests":"20"}
+,{"day":"2026-01-31T00:00:00.000","agency":"HPD","borough":"BRONX","requests":"1950"}
+,{"day":"2026-01-31T00:00:00.000","agency":"HPD","borough":"BROOKLYN","requests":"1746"}
+,{"day":"2026-01-31T00:00:00.000","agency":"HPD","borough":"MANHATTAN","requests":"1415"}
+,{"day":"2026-01-31T00:00:00.000","agency":"HPD","borough":"QUEENS","requests":"834"}
+,{"day":"2026-01-31T00:00:00.000","agency":"HPD","borough":"STATEN ISLAND","requests":"119"}
+,{"day":"2026-01-31T00:00:00.000","agency":"NYPD","borough":"BRONX","requests":"778"}
+,{"day":"2026-01-31T00:00:00.000","agency":"NYPD","borough":"BROOKLYN","requests":"1429"}
+,{"day":"2026-01-31T00:00:00.000","agency":"NYPD","borough":"MANHATTAN","requests":"597"}
+,{"day":"2026-01-31T00:00:00.000","agency":"NYPD","borough":"QUEENS","requests":"1298"}
+,{"day":"2026-01-31T00:00:00.000","agency":"NYPD","borough":"STATEN ISLAND","requests":"148"}
+,{"day":"2026-01-31T00:00:00.000","agency":"OOS","borough":"BRONX","requests":"2"}
+,{"day":"2026-01-31T00:00:00.000","agency":"OOS","borough":"BROOKLYN","requests":"4"}
+,{"day":"2026-01-31T00:00:00.000","agency":"OOS","borough":"MANHATTAN","requests":"1"}
+,{"day":"2026-01-31T00:00:00.000","agency":"OOS","borough":"QUEENS","requests":"2"}
+,{"day":"2026-01-31T00:00:00.000","agency":"TLC","borough":"BRONX","requests":"12"}
+,{"day":"2026-01-31T00:00:00.000","agency":"TLC","borough":"BROOKLYN","requests":"13"}
+,{"day":"2026-01-31T00:00:00.000","agency":"TLC","borough":"MANHATTAN","requests":"46"}
+,{"day":"2026-01-31T00:00:00.000","agency":"TLC","borough":"QUEENS","requests":"19"}
+,{"day":"2026-01-31T00:00:00.000","agency":"TLC","borough":"Unspecified","requests":"1"}]

@@ -1,0 +1,53 @@
+{
+  "scope": "NYC January 2026 public 311 aggregate, simulated reallocations only",
+  "axes": [
+    "day",
+    "agency",
+    "borough"
+  ],
+  "input_sha256": "5e188edfed53c506c5d8b5c13580cfc9c4e811e2b3e47e7471c1749d8b9c735c",
+  "cells": 2040,
+  "requests": 348558,
+  "results": {
+    "0": {
+      "rectangles_available": 19790,
+      "trials": 250,
+      "detected": {
+        "totals_only": 0,
+        "all_one_way_margins": 0,
+        "only_agency_by_borough": 250,
+        "all_two_way_margins": 250,
+        "keyed_full_comparison": 250
+      }
+    },
+    "1": {
+      "rectangles_available": 54286,
+      "trials": 250,
+      "detected": {
+        "totals_only": 0,
+        "all_one_way_margins": 0,
+        "only_agency_by_borough": 0,
+        "all_two_way_margins": 250,
+        "keyed_full_comparison": 250
+      }
+    },
+    "2": {
+      "rectangles_available": 152587,
+      "trials": 250,
+      "detected": {
+        "totals_only": 0,
+        "all_one_way_margins": 0,
+        "only_agency_by_borough": 0,
+        "all_two_way_margins": 250,
+        "keyed_full_comparison": 250
+      }
+    },
+    "all_margins_preserved_cube": {
+      "trials": 250,
+      "detected": {
+        "all_two_way_margins": 0,
+        "keyed_full_comparison": 250
+      }
+    }
+  }
+}
